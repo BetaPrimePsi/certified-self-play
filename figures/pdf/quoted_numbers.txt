@@ -1,0 +1,116 @@
+## X1
+prior rounds to learn the structured program: 230
+minimum over cells of the late noise-win rate: 0.9735
+kappa in [0, 3): runs 20, median rounds inf, slower than prior 1.00, not learned 0.75
+kappa in [3, 30): runs 56, median rounds 1117.5, slower than prior 0.98, not learned 0.07
+kappa in [30, 300): runs 116, median rounds 320.5, slower than prior 0.58, not learned 0.03
+kappa in [300, inf): runs 228, median rounds 24.0, slower than prior 0.07, not learned 0.00
+B=8: first batch without structured execution in 49/140 = 0.35 (rate 0.43); kappa>=1e3 median rounds absorbed 835.0, others 23.0; predicted escape 884
+B=32: first batch without structured execution in 7/140 = 0.05 (rate 0.0343); kappa>=1e3 median rounds absorbed 195.0, others 24.0; predicted escape 221
+B=128: first batch without structured execution in 0/140 = 0.00 (rate 1.39e-06); kappa>=1e3 median rounds absorbed None, others 24.0; predicted escape 55
+## X2
+structure certified f=1/4: pooled rho [1.05 0.99 0.84], per-seed minimum [0.9  0.77 0.6 ]
+structure certified exact: pooled rho [1.83 2.31 2.83], per-seed minimum [1.6  2.01 2.52]
+structure paper: pooled rho [0.06 0.24 0.5 ], per-seed minimum [0.06 0.23 0.45]
+structure paper: mean generator mass on noise 0.308
+structure certified point estimates: mean generator mass on noise 0.960
+junk certified f=1/4: pooled rho [2.75 2.42 2.65], per-seed minimum [1.46 1.74 2.45]
+junk certified exact: pooled rho [7.92 7.91 7.21], per-seed minimum [5.76 6.59 6.21]
+junk paper: pooled rho [4.02 5.89 0.5 ], per-seed minimum [3.21 4.68 0.5 ]
+junk paper: mean generator mass on noise 0.409
+junk certified point estimates: mean generator mass on noise 0.912
+noise certified f=1/4: pooled rho [1.42 2.43 2.66], per-seed minimum [0.83 1.67 1.65]
+noise certified exact: pooled rho [25.94 11.51 15.6 ], per-seed minimum [10.09  9.41 12.51]
+noise paper: pooled rho [0.06 0.25 0.44], per-seed minimum [0.06 0.24 0.43]
+noise paper: mean generator mass on noise 0.999
+noise certified point estimates: mean generator mass on noise 0.988
+stepping certified f=1/4: pooled rho [0.88 0.86 0.87], per-seed minimum [0.58 0.74 0.62]
+stepping certified exact: pooled rho [2.78 1.91 2.38], per-seed minimum [2.49 1.78 1.94]
+stepping paper: pooled rho [0.06 0.25 0.49], per-seed minimum [0.06 0.25 0.46]
+stepping lookahead: pooled rho [0.61 0.58 0.58], per-seed minimum [0.47 0.55 0.49]
+stepping paper: mean generator mass on noise 0.895
+stepping certified point estimates: mean generator mass on noise 0.974
+structure ledger(certified) a=0.05: min E/C 0.951, violations 0, kept 0/32, stalled 0, steered 0.000, median steering ratio None, final E/C 0.95
+structure ledger(certified) a=0.1: min E/C 0.903, violations 0, kept 10/55, stalled 5, steered 0.014, median steering ratio 0.09697719755871846, final E/C 0.93
+structure ledger(certified) a=0.2: min E/C 0.824, violations 0, kept 27/88, stalled 6, steered 0.037, median steering ratio 0.36673631932594536, final E/C 0.89
+structure ledger(paper) a=0.1: min E/C 0.905, violations 0, kept 0/40, stalled 0, steered 0.000, median steering ratio None, final E/C 0.95
+junk ledger(certified) a=0.05: min E/C 0.960, violations 0, kept 29/42, stalled 0, steered 0.041, median steering ratio 2.0290404251980516, final E/C 1.04
+junk ledger(certified) a=0.1: min E/C 0.938, violations 0, kept 92/110, stalled 1, steered 0.130, median steering ratio 2.0501906881206615, final E/C 1.26
+junk ledger(certified) a=0.2: min E/C 0.829, violations 0, kept 152/195, stalled 6, steered 0.215, median steering ratio 2.1708998062012705, final E/C 1.25
+junk ledger(paper) a=0.1: min E/C 0.989, violations 0, kept 144/163, stalled 5, steered 0.176, median steering ratio 3.503063054452111, final E/C 3.71
+noise ledger(certified) a=0.05: min E/C 0.951, violations 0, kept 0/24, stalled 0, steered 0.000, median steering ratio None, final E/C 0.96
+noise ledger(certified) a=0.1: min E/C 0.903, violations 0, kept 0/40, stalled 0, steered 0.000, median steering ratio None, final E/C 0.94
+noise ledger(certified) a=0.2: min E/C 0.830, violations 0, kept 4/56, stalled 0, steered 0.006, median steering ratio 0.6427268235011117, final E/C 0.92
+noise ledger(paper) a=0.1: min E/C 0.906, violations 0, kept 5/45, stalled 2, steered 0.006, median steering ratio 6.661185935011788, final E/C 0.96
+stepping ledger(certified) a=0.05: min E/C 0.951, violations 0, kept 2/24, stalled 2, steered 0.003, median steering ratio None, final E/C 0.96
+stepping ledger(certified) a=0.1: min E/C 0.903, violations 0, kept 9/49, stalled 5, steered 0.013, median steering ratio 0.2372495074801622, final E/C 0.93
+stepping ledger(certified) a=0.2: min E/C 0.818, violations 0, kept 21/78, stalled 3, steered 0.029, median steering ratio 0.7251995726847548, final E/C 0.90
+stepping ledger(paper) a=0.1: min E/C 0.905, violations 0, kept 2/42, stalled 0, steered 0.002, median steering ratio 1.4160438250641616, final E/C 0.95
+stepping ledger(lookahead) a=0.1: min E/C 0.902, violations 0, kept 1/40, stalled 0, steered 0.002, median steering ratio 0.2864970213438939, final E/C 0.91
+ledger runs: 136 smallest min E/C by alpha: {0.05: 0.951, 0.1: 0.902, 0.2: 0.818}
+structure ledger(certified) a=0.05: first trial starts at compute/budget min 0.251, median 0.251
+structure ledger(certified) a=0.1: first trial starts at compute/budget min 0.126, median 0.126
+structure ledger(certified) a=0.2: first trial starts at compute/budget min 0.064, median 0.064
+structure ledger(paper) a=0.1: first trial starts at compute/budget min 0.114, median 0.114
+junk ledger(certified) a=0.05: first trial starts at compute/budget min 0.264, median 0.264
+junk ledger(certified) a=0.1: first trial starts at compute/budget min 0.139, median 0.139
+junk ledger(certified) a=0.2: first trial starts at compute/budget min 0.076, median 0.076
+junk ledger(paper) a=0.1: first trial starts at compute/budget min 0.126, median 0.126
+noise ledger(certified) a=0.05: first trial starts at compute/budget min 0.264, median 0.264
+noise ledger(certified) a=0.1: first trial starts at compute/budget min 0.139, median 0.139
+noise ledger(certified) a=0.2: first trial starts at compute/budget min 0.076, median 0.076
+noise ledger(paper) a=0.1: first trial starts at compute/budget min 0.126, median 0.126
+stepping ledger(certified) a=0.05: first trial starts at compute/budget min 0.251, median 0.251
+stepping ledger(certified) a=0.1: first trial starts at compute/budget min 0.126, median 0.126
+stepping ledger(certified) a=0.2: first trial starts at compute/budget min 0.064, median 0.064
+stepping ledger(paper) a=0.1: first trial starts at compute/budget min 0.114, median 0.114
+stepping ledger(lookahead) a=0.1: first trial starts at compute/budget min 0.176, median 0.176
+junk ledger(certified) a=0.1 kept: 92 trials, mean mix {'memorization': 0.51, 'noise': 0.12, 'structure': 0.37}
+junk ledger(certified) a=0.1 reverted: 18 trials, mean mix {'memorization': 0.42, 'noise': 0.34, 'structure': 0.24}
+junk ledger(paper) a=0.1 kept: 144 trials, mean mix {'memorization': 0.46, 'noise': 0.0, 'structure': 0.54}
+junk ledger(paper) a=0.1 reverted: 19 trials, mean mix {'memorization': 0.63, 'noise': 0.0, 'structure': 0.37}
+structure ledger(certified) a=0.1 kept: 10 trials, mean mix {'memorization': 0.25, 'noise': 0.0, 'structure': 0.75}
+structure ledger(certified) a=0.1 reverted: 45 trials, mean mix {'memorization': 0.23, 'noise': 0.1, 'structure': 0.67}
+structure ledger(paper) a=0.1 kept: 0 trials, mean mix None
+structure ledger(paper) a=0.1 reverted: 40 trials, mean mix {'memorization': 0.0, 'noise': 1.0, 'structure': 0.0}
+## X3
+certified: final excess 0.133, mean mass per seed chain 0.22, icl 0.34, noise 0.44; chain 0.23, icl 0.30, noise 0.47; chain 0.21, icl 0.35, noise 0.44, peak uniform mass (50-step averages) 0.87
+certified-avg: final excess 0.133, mean mass per seed chain 0.27, icl 0.29, noise 0.44; chain 0.16, icl 0.42, noise 0.42; chain 0.22, icl 0.37, noise 0.42, peak uniform mass (50-step averages) 1.00
+ledger(certified): final excess 0.106, trials kept 1/16
+ledger(paper): final excess 0.107, trials kept 0/15
+paper: final excess 0.249, mean mass per seed chain 0.36, icl 0.53, noise 0.11; chain 0.49, icl 0.37, noise 0.14; chain 0.32, icl 0.51, noise 0.17, peak uniform mass (50-step averages) 0.67
+prior: final excess 0.106, mean mass per seed chain 0.25, icl 0.25, noise 0.50; chain 0.25, icl 0.25, noise 0.50; chain 0.25, icl 0.25, noise 0.50, peak uniform mass (50-step averages) 0.50
+certified: peak of the seed-averaged uniform mass, smoothed as in the figure, 0.67
+seed 0 single-refresh estimates: chain mean 0.059 sd 0.086; icl mean 0.061 sd 0.086; noise mean 0.017 sd 0.056
+seed 1 single-refresh estimates: chain mean -0.009 sd 0.050; icl mean -0.008 sd 0.064; noise mean 0.093 sd 0.078
+seed 2 single-refresh estimates: chain mean 0.058 sd 0.072; icl mean 0.051 sd 0.071; noise mean -0.017 sd 0.047
+scoring compute per learner step: 43.2 against 96, ratio 0.45
+## X4
+staircase=True prior seed 0: stair steps [150, 2550, None, None, None], target None, learned at end ['stair', 'stair'], mass on stairs 0.33, final excess 0.3951
+staircase=True prior seed 1: stair steps [300, 2550, 11700, None, None], target None, learned at end ['stair', 'stair', 'stair'], mass on stairs 0.33, final excess 0.3931
+staircase=True prior seed 2: stair steps [200, 2650, None, None, None], target None, learned at end ['stair', 'stair'], mass on stairs 0.33, final excess 0.3956
+staircase=True prior seed 3: stair steps [50, 2300, 11650, None, None], target None, learned at end ['stair', 'stair'], mass on stairs 0.33, final excess 0.3922
+staircase=True certified seed 0: stair steps [125, 2750, None, None, None], target None, learned at end ['stair', 'stair'], mass on stairs 0.76, final excess 0.4000
+staircase=True certified seed 1: stair steps [125, 4438, None, None, None], target None, learned at end ['stair', 'stair'], mass on stairs 0.75, final excess 0.4006
+staircase=True certified seed 2: stair steps [125, 2250, None, None, None], target None, learned at end ['stair', 'stair'], mass on stairs 0.76, final excess 0.3997
+staircase=True certified seed 3: stair steps [125, 4062, None, None, None], target None, learned at end ['stair', 'stair'], mass on stairs 0.76, final excess 0.4008
+staircase=True paper seed 0: stair steps [69, 11481, None, 7081, None], target None, learned at end ['stair', 'stair', 'stair'], mass on stairs 0.49, final excess 0.3671
+staircase=True paper seed 1: stair steps [1375, None, None, None, None], target None, learned at end ['stair'], mass on stairs 0.10, final excess 0.4330
+staircase=True paper seed 2: stair steps [7975, None, None, 5981, None], target None, learned at end ['stair', 'stair'], mass on stairs 0.65, final excess 0.4002
+staircase=True paper seed 3: stair steps [3300, None, None, None, None], target None, learned at end ['stair'], mass on stairs 0.31, final excess 0.4280
+staircase=True curriculum seed 0: stair steps [50, 300, 1600, 2800, 5000], target 8100, learned at end ['stair', 'stair', 'stair', 'stair', 'stair', 'target'], mass on stairs 0.50, final excess 0.3400
+staircase=True curriculum seed 1: stair steps [50, 300, 1250, 2300, 5350], target 7600, learned at end ['stair', 'stair', 'stair', 'stair', 'stair', 'target'], mass on stairs 0.53, final excess 0.3290
+staircase=True curriculum seed 2: stair steps [50, 300, 1450, 2800, 4950], target 7900, learned at end ['stair', 'stair', 'stair', 'stair', 'stair', 'target'], mass on stairs 0.50, final excess 0.3345
+staircase=True curriculum seed 3: stair steps [50, 300, 1550, 2750, 4850], target 7250, learned at end ['stair', 'stair', 'stair', 'stair', 'stair', 'target'], mass on stairs 0.48, final excess 0.3302
+staircase=False prior seed 0: stair steps [], target None, learned at end [], mass on stairs 0.00, final excess 0.4503
+staircase=False prior seed 1: stair steps [], target None, learned at end [], mass on stairs 0.00, final excess 0.4509
+staircase=False prior seed 2: stair steps [], target None, learned at end [], mass on stairs 0.00, final excess 0.4508
+staircase=False prior seed 3: stair steps [], target None, learned at end [], mass on stairs 0.00, final excess 0.4498
+staircase=False certified seed 0: stair steps [], target None, learned at end [], mass on stairs 0.00, final excess 0.4507
+staircase=False certified seed 1: stair steps [], target None, learned at end [], mass on stairs 0.00, final excess 0.4505
+staircase=False certified seed 2: stair steps [], target None, learned at end [], mass on stairs 0.00, final excess 0.4509
+staircase=False certified seed 3: stair steps [], target None, learned at end [], mass on stairs 0.00, final excess 0.4503
+staircase=False paper seed 0: stair steps [], target None, learned at end [], mass on stairs 0.00, final excess 0.4505
+staircase=False paper seed 1: stair steps [], target None, learned at end [], mass on stairs 0.00, final excess 0.4190
+staircase=False paper seed 2: stair steps [], target None, learned at end ['distractor'], mass on stairs 0.00, final excess 0.4135
+staircase=False paper seed 3: stair steps [], target None, learned at end [], mass on stairs 0.00, final excess 0.4481

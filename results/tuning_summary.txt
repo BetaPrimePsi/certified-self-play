@@ -1,0 +1,25 @@
+(0.3, 0.5, 0.25, 'exact'): mean U_4 1.65, by environment [0.69, 2.97, 2.13, 0.81]
+(0.3, 0.5, 0.25, 'diag'): mean U_4 1.52, by environment [0.33, 2.89, 2.17, 0.71]
+(0.3, 0.9, 0.25, 'diag'): mean U_4 1.30, by environment [0.0, 2.71, 2.03, 0.44]
+(1.0, 0.5, 0.0625, 'diag'): mean U_4 1.21, by environment [0.58, 1.67, 1.89, 0.7]
+(1.0, 0.5, 0.25, 'diag'): mean U_4 1.19, by environment [0.43, 1.54, 2.06, 0.74]
+(0.3, 0.5, 0.0625, 'exact'): mean U_4 1.19, by environment [0.2, 1.57, 1.96, 1.03]
+(0.3, 0.5, 0.0625, 'diag'): mean U_4 1.15, by environment [0.32, 1.88, 1.94, 0.47]
+(1.0, 0.5, 0.0625, 'exact'): mean U_4 1.14, by environment [0.69, 1.67, 1.5, 0.71]
+(1.0, 0.9, 0.25, 'diag'): mean U_4 1.12, by environment [0.22, 1.93, 1.8, 0.55]
+(1.0, 0.9, 0.25, 'exact'): mean U_4 0.98, by environment [0.11, 2.11, 1.41, 0.3]
+(0.3, 0.9, 0.25, 'exact'): mean U_4 0.96, by environment [0.33, 2.29, 1.76, -0.52]
+(1.0, 0.9, 0.0625, 'exact'): mean U_4 0.94, by environment [0.46, 1.73, 1.47, 0.09]
+(1.0, 0.5, 0.25, 'exact'): mean U_4 0.82, by environment [0.15, 1.41, 1.58, 0.15]
+(1.0, 0.9, 0.0625, 'diag'): mean U_4 0.69, by environment [-0.15, 1.69, 0.74, 0.47]
+(0.3, 0.9, 0.0625, 'exact'): mean U_4 0.22, by environment [-0.89, 0.86, 0.71, 0.21]
+(0.3, 0.9, 0.0625, 'diag'): mean U_4 -0.05, by environment [-1.18, 1.28, 1.04, -1.32]
+selected: (0.3, 0.5, 0.25, 'exact')
+structure stratified=True: kept 1/23, median trial standard error 2.20e-03
+structure stratified=False: kept 3/27, median trial standard error 2.50e-03
+junk stratified=True: kept 49/62, median trial standard error 5.92e-05
+junk stratified=False: kept 15/34, median trial standard error 1.27e-04
+noise stratified=True: kept 0/20, median trial standard error 1.10e-02
+noise stratified=False: kept 2/24, median trial standard error 5.22e-03
+stepping stratified=True: kept 2/23, median trial standard error 3.09e-03
+stepping stratified=False: kept 2/24, median trial standard error 4.61e-03
